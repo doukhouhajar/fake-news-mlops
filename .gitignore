@@ -1,0 +1,40 @@
+/data/
+/logs/
+/models/
+/.vector_cache/
+
+# Python build & cache
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Filetypes ML 
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.npz
+*.npy
+*.bin
+*.pb
+*.tflite
+*.zip
+
+
+# GloVe 
+glove.*
+
+# Artefacts de monitoring 
+monitoring/*.png
+monitoring/*.json
+monitoring/*.html
